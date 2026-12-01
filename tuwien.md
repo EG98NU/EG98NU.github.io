@@ -29,7 +29,7 @@ nav-menu: true
                     <h3>Reinforcement Learning forestry crane control</h3>
                     <p>Project assigned by the Austrian Institute of Technology (AIT):
                     Development of a Reinforcement Learning controller which uses a PPO agent on a forestry crane simulated model to perform a task that includes approach, grasping and lifting of timber logs.
-                    [Repository in construction...] </p>
+                    [I am not allowed to share the repository] </p>
                     <ul class="actions vertical">
                         <li><a href="{{ 'assets/pdf/RLLG_complete.pdf' | relative_url  }}" target="_blank" class="button special icon fa-file-pdf-o">View presentation</a></li>
                         <!-- <li><a href="" target="_blank" class="button special icon fa-github">View repo</a></li> -->
